@@ -7,12 +7,12 @@ However, when the site use level customer profile exists, it should be used to  
 
 [This blog post](http://oracleappstechworld.blogspot.com/2011/03/tcauseful-scripts.html) shows an interest way to get the override/defaulting logic right.
 
-and cp.cust_account_profile_id = (
-select max(cp2.cust_account_profile_id)
-from hz_customer_profiles cp2
-where cust_acct.cust_account_id = cp2.cust_account_id
-and (site_uses.site_use_id = cp2.site_use_id
-or
-cp2.site_use_id is null
-)) 
+    and cp.cust_account_profile_id = (
+    select max(cp2.cust_account_profile_id)
+    from hz_customer_profiles cp2
+    where cust_acct.cust_account_id = cp2.cust_account_id
+    and (site_uses.site_use_id = cp2.site_use_id
+    or
+    cp2.site_use_id is null
+    )) 
 
