@@ -7,3 +7,4 @@ IEX was first developed as part of EBS CRM and JTF resource is part of EBS CRM f
 
 In R12, it is moved under AR.
 
+See [here - iex resource collectors to ar collectors](http://oracleappscommunity.com/oracle/blog/4616/iex-resource-collectors-to-ar-collectors/).
