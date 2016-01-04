@@ -16,3 +16,7 @@ However, when the site use level customer profile exists, it should be used to  
     cp2.site_use_id is null
     )) 
 
+While I believe that this way is mostly correct, it adds the unnecessary overhead to run this correlated sub-query with the aggregate logic.  
+
+We do not need to use this method to get equally or even better result.
+
